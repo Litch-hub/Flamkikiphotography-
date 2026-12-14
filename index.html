@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flamkiki Photography</title>
+<meta name="claude:search" content="Portfolio website for Flamkiki Photography, a couples, wedding, family and maternity photographer based in Pretoria. Visitors choose a shoot type, browse the photo galleries in a full-screen viewer and follow the Instagram link to get in touch. Dark charcoal, olive and soft tan design in the style of wedding photographer portfolio sites.">
+<meta name="description" content="Flamkiki Photography: couples, wedding, family and maternity photography in Pretoria.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F0E0C;--olive:#25251A;--tan:#8F7A5A;--tan2:#A8926F;--cream:#EAE4D8;--muted:#A39C8E;--line:#2D2B24;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--cream);font:300 .95rem/1.8 var(--sans);overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:2px solid var(--tan2);outline-offset:3px}
+img{display:block;max-width:100%}
+.hidden{display:none!important}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(1.3rem + env(safe-area-inset-top,0px)) clamp(1.1rem,4vw,3rem) 1.3rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+nav a{text-decoration:none}nav .l a{margin-right:1.6rem}nav .l a:hover{color:var(--tan2)}
+.btn{display:inline-block;padding:.85rem 1.7rem;background:var(--tan);color:#0F0E0C;border:0;text-decoration:none;font:500 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .25s}
+.btn:hover{background:var(--tan2)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:6rem 1.5rem 9rem;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(15,14,12,.55),rgba(15,14,12,.35) 45%,rgba(15,14,12,.75))}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-1px;height:90px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero .in{position:relative;z-index:2;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.hero h1{font:300 clamp(3rem,10vw,7.5rem)/1 var(--serif);letter-spacing:.06em;margin:0 0 1.2rem;text-transform:uppercase}
+.hero h1 small{display:block;font:400 .75rem var(--sans);letter-spacing:.5em;margin-top:.8rem}
+.hero p{font:italic 300 clamp(1.3rem,3vw,1.9rem) var(--serif);margin:0 auto 2.2rem;max-width:30ch}
+section{padding:clamp(3.5rem,8vw,6rem) clamp(1.1rem,4vw,3rem)}
+.in2{max-width:1100px;margin:0 auto}
+h2{font:300 clamp(2rem,5vw,3.4rem)/1.1 var(--serif);text-align:center;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .6rem}
+.sub{text-align:center;color:var(--muted);margin:0 auto 3rem;max-width:46ch}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:1.8rem 1.3rem;max-width:1000px;margin:0 auto}.cat{flex:0 0 calc((100% - 2.6rem)/3)}
+.cat{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:center}
+.cat .box{overflow:hidden;aspect-ratio:3/4;background:var(--olive)}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .7s,filter .5s;filter:brightness(.92)}
+.cat:hover img{transform:scale(1.05);filter:brightness(1.05)}
+.cat h3{font:300 1.8rem var(--serif);letter-spacing:.1em;text-transform:uppercase;margin:1rem 0 .6rem}
+.cat span{display:inline-block;background:var(--tan);color:#0F0E0C;padding:.4rem 1.1rem;font:500 .65rem var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.about{background:var(--olive)}
+.about p{font:300 clamp(1.3rem,2.6vw,1.75rem)/1.5 var(--serif);max-width:34ch;margin:0 auto 2rem}
+.about .lead{font:300 clamp(1.4rem,2.8vw,1.9rem)/1.45 var(--serif);max-width:36ch;margin:0 0 2rem;text-align:left}
+.about .story{max-width:62ch;margin:0;text-align:left}
+.about .story p{font:300 1rem/1.85 var(--sans);margin:0 0 1.2rem;max-width:none}
+.about .story h3{font:500 .72rem var(--sans);letter-spacing:.25em;text-transform:uppercase;color:var(--tan2);margin:2.2rem 0 .6rem}
+.hero .loc{display:block;font:400 .72rem var(--sans);letter-spacing:.3em;text-transform:uppercase;margin:-1.2rem 0 2.2rem}
+.aboutgrid{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.portrait{margin:0;position:sticky;top:2rem}
+.portrait img{width:100%;aspect-ratio:9/10;object-fit:cover;object-position:50% 80%;border-radius:200px 200px 3px 3px;background:#ddd}
+.about h2{text-align:left}
+.reviews .rv{columns:2 320px;column-gap:1.3rem;max-width:1000px;margin:0 auto}
+.reviews .card{margin:0 0 1.3rem;background:var(--olive);border:1px solid var(--line);padding:1.8rem 1.6rem;break-inside:avoid}
+.reviews blockquote{margin:0 0 1.2rem;font:italic 300 1.2rem/1.6 var(--serif)}
+.reviews figcaption{font:500 .68rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--tan2)}
+#gallery{padding-top:calc(6rem + env(safe-area-inset-top,0px));min-height:100svh}
+.back{background:none;border:0;color:var(--tan2);font:500 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;margin-bottom:2rem;padding:0}
+.gal{columns:3 260px;column-gap:1rem;margin-top:2.5rem}
+.gal button{display:block;width:100%;padding:0;margin:0 0 1rem;border:0;background:var(--olive);cursor:zoom-in;break-inside:avoid;overflow:hidden}
+.gal img{width:100%;height:auto;transition:transform .6s,filter .4s}
+.gal button:hover img{transform:scale(1.03);filter:brightness(1.08)}
+.other{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-top:3rem}
+.other button{background:none;border:1px solid var(--line);color:var(--cream);padding:.55rem 1.3rem;font:400 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.other button:hover{border-color:var(--tan2);color:var(--tan2)}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact p{color:var(--muted);margin:0 auto 1.8rem;max-width:40ch}
+.handle{display:block;font:300 clamp(1.4rem,4vw,2.4rem) var(--serif);margin-bottom:2rem;letter-spacing:.04em}
+footer{text-align:center;color:var(--muted);font-size:.72rem;letter-spacing:.15em;padding:1.5rem 1rem 2.5rem;text-transform:uppercase}
+.lb{position:fixed;inset:0;z-index:30;background:rgba(8,7,6,.95);display:none;align-items:center;justify-content:center;padding:1rem}
+.lb.open{display:flex}
+.lb img{max-height:84vh;max-width:min(94vw,1000px);width:auto;height:auto;object-fit:contain}
+.lb .ctl{position:absolute;left:0;right:0;bottom:calc(1rem + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;gap:.6rem}
+.lb .ctl button{background:rgba(15,14,12,.7);border:1px solid var(--line);color:var(--cream);padding:.5rem 1.2rem;font:400 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.lb .ctl button:hover{border-color:var(--tan2);color:var(--tan2)}
+@media (max-width:760px){.aboutgrid{grid-template-columns:1fr}.portrait{position:static;max-width:320px;margin:0 auto}.about h2{text-align:center}.cat{flex:0 0 calc(50% - .7rem)}.cat h3{font-size:1.4rem}nav .l a:nth-child(2){display:none}.lb img{max-height:78vh}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="home">
+<header class="hero" id="top">
+  <img class="bg" data-img="sunset" alt="Couple sharing a quiet moment at sunset">
+  <div class="shade"></div>
+  <nav><div class="l"><a href="#shoots">Shoots</a><a href="#about">About</a><a href="#contact">Contact</a></div><a class="btn" href="#contact">Let’s connect</a></nav>
+  <div class="in">
+    <h1>Flamkiki<small>Photography</small></h1>
+    <p>Photography for couples, weddings, families and maternity, full of real moments.</p>
+    <span class="loc">Based in Pretoria</span>
+    <a class="btn" href="#shoots">View my work</a>
+  </div>
+</header>
+
+<section id="shoots"><div class="in2">
+  <h2>Choose a shoot</h2>
+  <p class="sub">Pick a style to see photos from real sessions.</p>
+  <div class="cats" id="cats"></div>
+</div></section>
+
+<section class="about" id="about"><div class="in2 aboutgrid">
+  <figure class="portrait"><img data-img="portrait" alt="Portrait of photographer Zeldine, sitting on a white studio floor with her hand in her hair"></figure>
+  <div class="aboutcopy">
+  <h2>Hi, I’m Zeldine</h2>
+  <p class="lead">I’m a lifestyle, engagement and special-moment photographer based in Pretoria.</p>
+  <div class="story">
+    <p>From the beginning, photography has always been more than a photo. It is a talent given to someone to capture other people’s love stories, happy moments and all the unfiltered moments. It’s a gift given to me to capture all the beautiful memories that other people bring.</p>
+    <p>For me, photography is about collecting the small laughs and sneak peeks exchanged by loved ones. It’s about capturing the big hugs and funny moments between loved ones, and the quiet in-between moments that count.</p>
+    <p>My goal as a photographer will never be to just capture your moment, but rather to make that moment a beautiful reminder that you can laugh as loud as you can, be quiet for a moment, run around and enjoy the fresh air and beautiful skies. I want to capture the unfiltered moment where you can be yourself and still feel beautiful and special.</p>
+    <p>Beyond photography, I love winter mornings and the smell of rainy days. I love taking photos, but I also enjoy it when photos are taken of me. I enjoy time with loved ones and lazy Sunday afternoon naps when I am not busy with a photoshoot. I really love flamingos and have a soft spot for animals.</p>
+    <p>Something I do before every photoshoot is pray over my session, and I believe it has made photoshoots so much more than just taking photos of people.</p>
+    <p>If you are looking for someone to capture your story in a special way that makes your photos feel real and magical to you, I’d like to be that person. So let’s capture your beautiful moments together.</p>
+    <h3>For the future</h3>
+    <p>As a photographer who works a full-time job, I am still blessed to be able to follow my dream of becoming a full-time photographer one day. I’m excited to keep growing, creating and making memories everywhere I go.</p>
+  </div>
+  <a class="btn" href="#contact" style="margin-top:1.5rem">Book a shoot</a>
+</div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="in2">
+  <h2>Kind words</h2>
+  <p class="sub">What a few of my clients had to say.</p>
+  <div class="rv">
+    <figure class="card"><blockquote lang="af">Absoluut STUNNING Fotos! 😍<br>Ek / ons is mal daaroor! Sal dit definitief weer doen! 😁 dit was super fun! Baie gemaklik! Baie lag! Mens hoef nie eers idees te he nie! All in the moment, super super cute! Ek kan nie ophou na die fotos kyk nie! 🤭 en daar is definitely nie n favorite nie! Almal is net…ewe flippen mooi! 🤩🤩 100♾️/10 recommended!!! Ek wag geduldig vir die Birthday shoot! 🤭❤️🙏🏻</blockquote><figcaption>Client</figcaption></figure>
+    <figure class="card"><blockquote lang="af">Ahhhhh vreeslikkkk dankieeee!!!! Ek is letterlik malllll oor hulle almal<br><br>Jy het regtig baieeee mooi geneem en ons gaan deffintief weer by jou neeem!!!!!<br><br>So baieeeeeeeee dankie😍😍😍😍</blockquote><figcaption>Client</figcaption></figure>
+    <figure class="card"><blockquote lang="af">Liewe Zeldine 🌺<br>Dankie vir die  fotos wat jy geneem het van my en my verloofde vir ons engagement shoot dit is amazing 😱<br>Jy het ons baie gemaklik laat voel en ons jou idees is awesome. Dankie vir al jou moeite en tyd wat jy ingesit het om dit vir ons lekker te maak en nie te skaam te wees vir die kamera nie 🙈.<br><br>Dankie vir alles 🤗<br><br>Van Stadens 😉</blockquote><figcaption>Van Stadens · Engagement shoot</figcaption></figure>
+    <figure class="card"><blockquote lang="af">Zeldine is 'n ongelooflike fotograaf. Sy het nie net 'n oog vir goeie beligting en alles wat 'n foto fantasties sal laat lyk nie, maar sy doen ook die ekstra moeite om my matriekafskeid fotos mooi te maak. Sy het 'n persoonlike inspirasiebladsy saamgebring met idees/posisies, ens. wat sy gedink het goed vir my sou werk en daarvoor is ek ewig dankbaar. Zeldine is ook vriendelik en laat jou werklik gemaklik voel. Sy het ook my gesinsfoto's geneem en hulle het pragtig uitgekom. Kan nie wag om weer saam met haar te werk nie! ❤️📸</blockquote><figcaption>Client · Matric dance and family shoot</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="in2">
+  <h2>Let’s connect</h2>
+  <p>Send me a message on Instagram to ask about a shoot or to book a date.</p>
+  <a class="handle" href="https://www.instagram.com/flam.kiki01photography/" target="_blank" rel="noopener">@flam.kiki01photography</a>
+  <a class="btn" href="https://www.instagram.com/flam.kiki01photography/" target="_blank" rel="noopener">Message on Instagram</a>
+</div></section>
+<footer>© 2026 Flamkiki Photography</footer>
+</div>
+
+<section id="gallery" class="hidden"><div class="in2">
+  <button class="back" id="back">← Back</button>
+  <h2 id="gt"></h2>
+  <p class="sub" id="gs"></p>
+  <div class="gal" id="gal"></div>
+  <div class="other" id="other"></div>
+  <div style="text-align:center;margin-top:3rem"><a class="btn" href="https://www.instagram.com/flam.kiki01photography/" target="_blank" rel="noopener">Book this shoot</a></div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbimg" alt="">
+  <div class="ctl"><button id="pv">Previous</button><button id="nx">Next</button><button id="cl">Close</button></div>
+</div>
+
+<script>
+var IMG={"laugh": "images/laugh.jpg", "field": "images/field.jpg", "lilacgrass": "images/lilacgrass.jpg", "glasses": "images/glasses.jpg", "bluewood": "images/bluewood.jpg", "wedkiss": "images/wedkiss.jpg", "tie": "images/tie.jpg", "hands": "images/hands.jpg", "kiss": "images/kiss.jpg", "matbelly": "images/matbelly.jpg", "mattop": "images/mattop.jpg", "truckwin": "images/truckwin.jpg", "bw": "images/bw.jpg", "portrait": "images/portrait.jpg", "suit": "images/suit.jpg", "mustang2": "images/mustang2.jpg", "bigfam": "images/bigfam.jpg", "doorway": "images/doorway.jpg", "stairs": "images/stairs.jpg", "weddance": "images/weddance.jpg", "forest": "images/forest.jpg", "matlaugh": "images/matlaugh.jpg", "wedexit": "images/wedexit.jpg", "rustic": "images/rustic.jpg", "bluedress": "images/bluedress.jpg", "bougain": "images/bougain.jpg", "balloons2": "images/balloons2.jpg", "path": "images/path.jpg", "matbw": "images/matbw.jpg", "fam1": "images/fam1.jpg", "balcony": "images/balcony.jpg", "famportrait": "images/famportrait.jpg", "lilacfirst": "images/lilacfirst.jpg", "bluewalk": "images/bluewalk.jpg", "blanket": "images/blanket.jpg", "nose1": "images/nose1.jpg", "matside": "images/matside.jpg", "fam2": "images/fam2.jpg", "sofa": "images/sofa.jpg", "embrace": "images/embrace.jpg", "run": "images/run.jpg", "matannounce": "images/matannounce.jpg", "plane": "images/plane.jpg", "toast": "images/toast.jpg", "mustang1": "images/mustang1.jpg", "lilacpair": "images/lilacpair.jpg", "matpink": "images/matpink.jpg", "famblanket": "images/famblanket.jpg", "matpath": "images/matpath.jpg", "sunset": "images/sunset.jpg", "wedgroup": "images/wedgroup.jpg", "blue1": "images/blue1.jpg", "balloons1": "images/balloons1.jpg", "matkiss": "images/matkiss.jpg", "wedcake": "images/wedcake.jpg", "matscan": "images/matscan.jpg", "nose2": "images/nose2.jpg", "wedveil": "images/wedveil.jpg", "barrels": "images/barrels.jpg", "lilac1": "images/lilac1.jpg"};
+var shoots={
+ Couples:{cover:"nose1",d:"Relaxed, natural photos of the two of you.",list:[
+  ["sunset","Couple with foreheads together at sunset, holding hands"],
+  ["nose1","Couple touching noses in warm evening light"],
+  ["run","Couple running hand in hand on a road below a mountain"],
+  ["blanket","Couple laughing and dancing under a blanket in a grass field"],
+  ["field","Couple embracing in a golden field with a forehead kiss"],
+  ["laugh","Couple laughing together in a grassy field"]]},
+ Engagement:{cover:"kiss",d:"Celebrating the question and the yes.",list:[
+  ["kiss","Man kissing his fiancée’s forehead, engagement ring on her hand"],
+  ["nose2","Close-up of a couple touching noses, engagement ring in view"],
+  ["forest","Woman holding her fiancé’s face in a pine forest, ring visible"],
+  ["hands","Close-up of joined hands with an engagement ring"]]},
+ Wedding:{cover:"wedkiss",d:"Your whole day, from the first look to the last dance.",list:[
+  ["wedkiss","Groom kissing his bride’s forehead, her veil and ring in view"],
+  ["wedveil","Bride and groom smiling at each other beneath a pearl-studded veil"],
+  ["wedexit","Bride and groom walking through a shower of petals outside a thatched chapel"],
+  ["weddance","Bride and groom sharing a first dance on a lawn"],
+  ["wedgroup","Bride laughing with four groomsmen in suspenders"],
+  ["wedcake","Bride and groom cutting their wedding cake"]]},
+ Family:{cover:"fam1",d:"Close, joyful photos of the people you love most.",list:[
+  ["fam1","Family of five sitting together in a field"],
+  ["famportrait","Mother and father hugging their toddler between them"],
+  ["fam2","Parents kissing while their three children look up"],
+  ["famblanket","Parents laughing with their toddler on a picnic blanket"],
+  ["bigfam","Large extended family in pink and green outfits smiling together under a tree"]]},
+ Maternity:{cover:"matpath",d:"Soft, quiet moments while you wait.",list:[
+  ["matpath","Expecting couple embracing on a tree-lined path, her hand on her belly"],
+  ["matkiss","Father-to-be kissing his partner’s pearl-decorated belly"],
+  ["matannounce","Couple holding a baby bodysuit and ultrasound scan for a pregnancy announcement"],
+  ["matpink","Expecting couple smiling at each other, a soft toy resting on her belly under a big tree"],
+  ["matbw","Black and white portrait of an expecting couple with two young boys playing behind them"],
+  ["mattop","Expecting mother smiling on a white blanket, seen from above, beside a basket of lemons"],
+  ["matlaugh","Expecting mother laughing on a white blanket as her partner playfully covers her face"],
+  ["matbelly","Close-up of a pregnant belly decorated with tiny pearls"],
+  ["matside","Side view of a pregnant belly in soft pale blue"],
+  ["matscan","Ultrasound scan resting in a basket of lemons and pampas grass"]]},
+ "Matric Dance":{cover:"bw",d:"Dressed up and ready for the big night.",list:[
+  ["balloons1","Couple in formal wear holding gold balloons in front of a vintage truck"],
+  ["plane","Couple in navy formal wear spraying a drink in front of an orange vintage plane"],
+  ["bw","Black and white portrait of a couple in formal wear against a dark aircraft"],
+  ["truckwin","Couple in navy formal wear embracing, framed through a vintage truck window"],
+  ["suit","Young man in a navy paisley blazer leaning on a vintage truck"],
+  ["mustang2","Couple in black leaning on a white Mustang in front of a white Cape Dutch house"],
+  ["toast","Couple kissing while holding cocktail glasses"],
+  ["doorway","Couple in black raising cocktail glasses either side of a wooden double door"],
+  ["path","Couple in black walking hand in hand along a stone path to a white Cape Dutch house"],
+  ["embrace","Couple in black looking at each other in an embrace in a garden"],
+  ["mustang1","Couple in black posing beside a white Mustang in golden light"],
+  ["balcony","Couple in black standing at a balcony railing, looking away from each other"],
+  ["barrels","Couple in black standing together beside wine barrels"],
+  ["stairs","Couple in black on an outdoor staircase beside green leaves"],
+  ["lilacpair","Couple sitting close on the grass, she in a lilac gown and he in a blue suit with a purple tie"],
+  ["lilac1","Woman in a lilac lace gown resting her head on her partner’s shoulder among green leaves"],
+  ["lilacfirst","Man in a blue suit watching a woman in a lilac gown glance back at him in a garden"],
+  ["lilacgrass","Woman in a lilac ball gown smiling up at the camera while sitting on the grass"],
+  ["glasses","Couple sipping from decorated glasses while looking at each other"],
+  ["tie","Close-up of a man adjusting his grey and purple striped tie"],
+  ["bougain","Couple embracing beneath bright red bougainvillea"],
+  ["bluewalk","Couple holding hands and looking back over their shoulders in a field, she in a blue floral gown"],
+  ["bluedress","Woman in a blue floral gown glancing over her shoulder in a field"],
+  ["balloons2","Couple peeking out from behind blue and lilac balloons in a garden"],
+  ["blue1","Couple dancing outdoors, she in a blue floral gown and he in a blue suit"],
+  ["rustic","Playful pose with a man carrying his partner across his shoulders against a stone wall"],
+  ["sofa","Couple posing on a vintage sofa in front of a large wooden door"],
+  ["bluewood","Woman in a blue floral gown smiling in a rustic wooden doorway"]]}
+};
+document.querySelectorAll('[data-img]').forEach(function(e){e.src=IMG[e.dataset.img]});
+var cur=[],idx=0;
+var catsEl=document.getElementById('cats');
+Object.keys(shoots).forEach(function(k){
+  var b=document.createElement('button');b.className='cat';
+  b.innerHTML='<div class="box"><img alt="" src="'+IMG[shoots[k].cover]+'"></div><h3>'+k+'</h3><span>View photos</span>';
+  b.setAttribute('aria-label','View '+k+' photos');b.onclick=function(){openShoot(k)};catsEl.appendChild(b);
+});
+function openShoot(k){
+  var s=shoots[k];cur=s.list;
+  document.getElementById('gt').textContent=k;document.getElementById('gs').textContent=s.d;
+  var g=document.getElementById('gal');g.innerHTML='';
+  s.list.forEach(function(p,i){var b=document.createElement('button');b.setAttribute('aria-label','Open photo '+(i+1));
+    var im=document.createElement('img');im.src=IMG[p[0]];im.alt=p[1];im.loading='lazy';b.appendChild(im);b.onclick=function(){show(i)};g.appendChild(b)});
+  var o=document.getElementById('other');o.innerHTML='';
+  Object.keys(shoots).forEach(function(x){if(x!==k){var b=document.createElement('button');b.textContent='See '+x;b.onclick=function(){openShoot(x)};o.appendChild(b)}});
+  document.getElementById('home').classList.add('hidden');document.getElementById('gallery').classList.remove('hidden');window.scrollTo(0,0);
+}
+document.getElementById('back').onclick=function(){
+  document.getElementById('gallery').classList.add('hidden');document.getElementById('home').classList.remove('hidden');
+  document.getElementById('shoots').scrollIntoView();
+};
+var lb=document.getElementById('lb');
+function show(i){idx=(i+cur.length)%cur.length;var im=document.getElementById('lbimg');im.src=IMG[cur[idx][0]];im.alt=cur[idx][1];lb.classList.add('open');document.getElementById('cl').focus()}
+function shut(){lb.classList.remove('open')}
+document.getElementById('cl').onclick=shut;
+document.getElementById('pv').onclick=function(){show(idx-1)};
+document.getElementById('nx').onclick=function(){show(idx+1)};
+lb.onclick=function(e){if(e.target===lb)shut()};
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')shut();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+</script>
+</body>
+</html>
